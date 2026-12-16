@@ -1,0 +1,39 @@
+# JavaScript / Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# OpenCode session data (do not commit session state)
+.opencode/
+.opencode/progress/
+.opencode/_backup/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and temp evidence (from the notes pipeline)
+*.log
+_work/
+_dbg.py
+_get_transcripts.py
+_meta.py
+_parse_probe.py
+_probe.html
+_probe2.html
+_test_sub.py
+_test_sub2.py
+_test_pw.py
+_get_all_transcripts.py
+_add_durations.py
+_work/meta_raw.json
+_work/transcript_status.json
+_work/trans_run.log
+
+# Evidence transcripts (already consolidated into the master notes file)
+_work/transcripts/
